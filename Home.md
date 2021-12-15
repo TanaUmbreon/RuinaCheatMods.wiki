@@ -39,4 +39,4 @@ MOD制作者に向けて接待での動作テストをアシストする想定�
   |ページ名|コスト|性能|
   |:--|:-:|:--|
   |設定リロード<br><img src="https://github.com/TanaUmbreon/RuinaCheatMods/blob/main/TestingAssistGift/ArtWork/Cards/Reload.png" alt="[設定リロード]" width="140px">|0|[装着時発動] 設定リロードを行う|
-- ~~戦闘表象と効果アイコンが某ブ○ッキーの額の輪っかなのは作者の趣味(殴~~
+- ~~戦闘表象と状態アイコンが某ブ○ッキーの額の輪っかなのは作者の趣味(殴~~
