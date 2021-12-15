@@ -34,8 +34,11 @@ MOD制作者に向けて接待での動作テストをアシストする想定�
 - この戦闘表象を装着した指定司書が舞台に参加した時、設定ファイル `ModSettings.json` に従って敵味方それぞれのキャラクターに効果を適用します。  
   効果が適用されているキャラクターには以下の状態が付与されます。  
   |状態名|アイコン|効果|
-  |:--|:--|:--|
-  |月光の輪|<img src="https://github.com/TanaUmbreon/RuinaCheatMods/blob/main/TestingAssistGift/ArtWork/BufIcon/MoonlightRingBuf.png" width="20px" height="20px" >|カスタマイズされた様々な効果を発揮する<br>(効果名：*{適用中の効果名}*)|
-- 設定の変更はゲームの起動中でも可能で、変更すれば次の舞台の開始時に適用されます。
-- 接待に参加した各司書に追加される特殊バトルページ「設定リロード」を使用することで即座に適用されます。
+  |:--|:-:|:--|
+  |月光の輪|<img src="https://github.com/TanaUmbreon/RuinaCheatMods/blob/main/TestingAssistGift/ArtWork/BufIcon/MoonlightRingBuf.png" alt="[月光の輪]" width="24px" height="24px">|カスタマイズされた様々な効果を発揮する<br>(効果名：*{適用中の効果名}*)|
+- 設定ファイルの変更はゲームの起動中でも可能で、変更すれば次の舞台の開始時に適用されます。
+- 接待に参加した各司書に以下の特殊バトルページを追加します。これを使用することでも設定ファイルの変更を即座に適用されます。  
+  |ページ名|コスト|性能|
+  |:--|:-:|:--|
+  |設定リロード<br><img src="https://github.com/TanaUmbreon/RuinaCheatMods/blob/main/TestingAssistGift/ArtWork/Cards/Reload.png" alt="[設定リロード]" width="140px">|0|[装着時発動] 設定リロードを行う|
 - ~~戦闘表象と効果アイコンが某ブ○ッキーの額の輪っかなのは作者の趣味(殴~~
