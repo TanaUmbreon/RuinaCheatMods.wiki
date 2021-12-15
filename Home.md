@@ -1,11 +1,9 @@
-# Ruina Cheat MODs Wiki
-
 ゲーム「Library Of Ruina」のMOD第3弾です。以下のMODを個別に追加します。
 
 - [Book Drop Rate Changer](#Book-Drop-Rate-Changer)
 - [Testing Assist Gift](#Testing-Assist-Gift)
 
-## Book Drop Rate Changer
+# Book Drop Rate Changer
 
 敵が落とす本の数を倍増させるチート系MODです。  
 初期設定では落とす本の数が2倍になります。
@@ -15,7 +13,7 @@
 
 倍率の変更はゲームの起動中でも可能で、変更すれば即適用されます。
 
-## Testing Assist Gift
+# Testing Assist Gift
 
 敵味方全てのキャラクターに対して、個別に以下の効果を与えるチート系MODです。
 
@@ -25,7 +23,7 @@
 
 MOD制作者に向けて接待での動作テストをアシストする想定で作成しています。
 
-### 仕様
+## 仕様
 
 - セーブデータをロードした時、**各階層の指定司書**に以下の戦闘表象を追加します。  
   |戦闘表象名|装備位置|効果|
